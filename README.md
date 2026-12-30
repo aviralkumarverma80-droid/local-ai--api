@@ -1,5 +1,5 @@
 # Local AI-Powered CRUD API
-
+Working URL http://localhost:8000/docs#/default/get_note_notes_note_id_get
 A local AI-powered REST API built using FastAPI, SQLite, SQLAlchemy and Ollama.
 
 ## Features
